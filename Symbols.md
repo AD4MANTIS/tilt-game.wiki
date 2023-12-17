@@ -5,3 +5,6 @@ Here are some links to relevant UTF-8 characters:
 - [Block Elements](https://symbl.cc/en/unicode/blocks/block-elements/)
 - [Geometric Shapes](https://symbl.cc/en/unicode/blocks/geometric-shapes/)
 - [Miscellaneous Symbols and Arrows](https://symbl.cc/en/unicode/blocks/miscellaneous-symbols-and-arrows/)
+
+Console Colors:
+https://www.ditig.com/256-colors-cheat-sheet
